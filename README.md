@@ -1,2 +1,1 @@
-# story-bot
-Um bot do Discord feito especificamente para fazer você participar de uma história interativa (e outras coisas para passar o tempo)!
+Você já conversou com alguém no Discord e pensou: "Eu queria experienciar uma história interativa"? Agora você pode com este bot!
